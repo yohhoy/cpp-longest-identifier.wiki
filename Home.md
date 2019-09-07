@@ -1,5 +1,5 @@
 # History of long identifiers in C++ Specification
-## master (c+2a/n4830)
+## master (c++2a/n4830)
 ```
      1  atomic_compare_exchange_strong_explicit 39
      2  get_return_object_on_allocation_failure 39
